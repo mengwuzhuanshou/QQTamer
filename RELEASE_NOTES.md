@@ -1,3 +1,16 @@
+## v1.4.95（versionCode 100）
+
+> 汇总 v1.1.5 之后所有设备版迭代。宿主：Play 版 QQ 8.2.11（versionCode 1380）；NT 9.3.x 为兼容组。
+> Cumulative release of all device builds since v1.1.5. Host: Play QQ 8.2.11 (versionCode 1380); NT 9.3.x is the compatibility line.
+
+- **转发与消息**：合并转发/嵌套转发预加载与重试、单会话分页（本地加宽，不动服务端请求）、气泡换行修复。
+- **图片**：全原图档（气泡/查看器，按原图长边钳制显示盒）、图片预加载、缩略图放大。
+- **Play 8.2.11 专修**：夜间模式主题一键修复（9 套主题 + currentThemeId 回写）、主题下载修复、升级守卫、分享卡片/跳转与视频地址 host 修正。
+- **省电与系统框架**：保留原有后台收敛；新增 system_server 夜间收敛（闹钟/WakeLock/后台服务，默认关，需重启）与 doze 白名单一键移除（需 root）。
+- **厂商推送注入**：荣耀/小米/OPPO 已实机，vivo 无设备未实证；纯 LSP 注入，不重签宿主。
+
+---
+
 Release v1.1.3（versionCode 5）
 
 ⚠ AI-generated module / 本模块由 AI 生成，代码未经人工长期审计，请自行评估风险。
